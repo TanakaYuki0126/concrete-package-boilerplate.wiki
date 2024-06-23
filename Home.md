@@ -7,3 +7,7 @@
 * `controllers/single_page`配下に、viewと同じディレクトリ構造でコントローラーのファイルを記載。(`namespace`の記載を忘れない)
 * `install/singlepages.xml`に、追加したいページの情報を記載
 * `controller.php`でパッケージのバージョンを上げて管理画面から再度インストール
+
+# 詰まってるとこ
+- 1対多のリレーションでアイテムを追加できない
+- /dashboard/shindan を表示するとエラーが出る
