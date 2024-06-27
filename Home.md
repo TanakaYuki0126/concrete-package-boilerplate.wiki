@@ -1,8 +1,18 @@
-# packageの更新
-* `controller.php`の$pkgVersionを上げて管理画面→Concreteを拡張　よりアップデート可能
-* 更新時に`upgrade()`が走る。
+#　VSCodeでソースコード開いていく手順
+- `/home/kusanagi/concrete/`を開く
+![image](https://github.com/TanakaYuki0126/concrete-package-boilerplate/assets/86523364/3077286b-f58e-4e2f-9c67-ac014460aa14)
+- フォルダ構成
+    - `public`(ConcreteCMSの全体)
+        - `concrete`(ConcreteCMSのデフォルト。ここはいじらない)
+        - `packages`(ConcreteCMSで入れられるパッケージの集まり)
+            - `v9_package_boilerplate`(マカルーさん作成のサンプルパッケージ)
+    - vendor(PHPの外部ライブラリ入れ。node_modules的なもの。このフォルダをVSCodeの範囲に入れておかないとVSCode上でエラーが色々でる)
+## packageの更新(新しいページの追加、DBエンティティの追加)
+* `v9_package_boilerplate/controller.php`の$pkgVersionを上げる
+* ConcreteCMSの管理画面→「Concreteを拡張」ページから
+* 更新時に`upgrade()`関数が走る。
 * DBのエンティティを`src/`配下に記載しておくと、upgrade時にテーブルが自動で作成される。
-# シングルページを追加する手法
+## シングルページを追加する手法
 * `single_pages/`配下にviewのファイル/フォルダを記載
 * `controllers/single_page`配下に、viewと同じディレクトリ構造でコントローラーのファイルを記載。(`namespace`の記載を忘れない)
 * `install/singlepages.xml`に、追加したいページの情報を記載
