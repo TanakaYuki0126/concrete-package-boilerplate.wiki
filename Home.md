@@ -14,10 +14,13 @@
                     - `singlepages.xml`(シングルページのルーティング設定)
                 - `single_pages`(シングルページのView)
                     - `dashboard`(管理者画面=ダッシュボードのView)
-                    - `shindan`(田中が作成中の診断ページのコントローラー)
-
+                    - `shindan`(田中が作成中の診断ページのView)
                 - `src`(カスタムDBのDoctrineエンティティなど)
     - vendor(PHPの外部ライブラリ入れ。node_modules的なもの。このフォルダをVSCodeの範囲に入れておかないとVSCode上でエラーが色々でる)
+## 開発時のこと
+- MVCモデルに基づき、画面の見た目はView, Viewに変数を渡したりDBとやりとりしたり、Viewからのアクションを処理するロジックはControllerとして分ける。
+- 最も基本的なCRUDのコードは、`dashboard/products`にあるので、まずはこちらを確認(http://54.168.156.155/dashboard/products/search)
+- DBの作成は、テーブルの構造に対応するエンティティやリポジトリのphpファイルを作成し、packageのバージョンを上げてCMSからアップデートする。
 ## packageのアップデート(新しいページの追加、DBエンティティの追加。PHPファイルの編集のみであればバージョンアップは不要)
 * `v9_package_boilerplate/controller.php`の$pkgVersionを上げる
 * ConcreteCMSの管理画面→「Concreteを拡張」ページから
