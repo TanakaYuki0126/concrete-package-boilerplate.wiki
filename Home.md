@@ -6,8 +6,16 @@
         - `concrete`(ConcreteCMSのデフォルト。ここはいじらない)
         - `packages`(ConcreteCMSで入れられるパッケージの集まり)
             - `v9_package_boilerplate`(マカルーさん作成のサンプルパッケージ)
+                - controllers(Controller用)
+                    - single_page(シングルページのコントローラー,中身はURLのパスと同じ構造)
+                        - dashboard(ダッシュボード(管理者画面)ページのコントローラー)
+                        - shindan(田中が作成中の診断ページのコントローラー)
+                - install(インストール時にシングルページなどの設定を読み込む用)
+                    - singlepages.xml(シングルページのルーティング設定)
+                - single_pages(シングルページのView用)
+                - src(カスタムDBのDoctrineエンティティなど)
     - vendor(PHPの外部ライブラリ入れ。node_modules的なもの。このフォルダをVSCodeの範囲に入れておかないとVSCode上でエラーが色々でる)
-## packageの更新(新しいページの追加、DBエンティティの追加)
+## packageのアップデート(新しいページの追加、DBエンティティの追加。PHPファイルの編集のみであればバージョンアップは不要)
 * `v9_package_boilerplate/controller.php`の$pkgVersionを上げる
 * ConcreteCMSの管理画面→「Concreteを拡張」ページから
 * 更新時に`upgrade()`関数が走る。
