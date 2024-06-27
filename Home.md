@@ -5,7 +5,7 @@
     - `public`(ConcreteCMSの全体)
         - `concrete`(ConcreteCMSのデフォルト。ここはいじらない)
         - `packages`(ConcreteCMSで入れられるパッケージの集まり)
-            - `v9_package_boilerplate`(マカルーさん作成のサンプルパッケージ)
+            - `v9_package_boilerplate`(マカルーさん作成のサンプルパッケージ。この中身をいじっていっている)
                 - `controllers`(Controller用)
                     - `single_page`(シングルページのコントローラー,中身はURLのパスと同じ構造)
                         - `dashboard`(ダッシュボード(管理者画面)ページのコントローラー)
