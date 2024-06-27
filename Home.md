@@ -1,4 +1,4 @@
-#　VSCodeでソースコード開いていく手順
+## VSCodeでソースコード開いていく手順
 - `/home/kusanagi/concrete/`を開く
 ![image](https://github.com/TanakaYuki0126/concrete-package-boilerplate/assets/86523364/3077286b-f58e-4e2f-9c67-ac014460aa14)
 - フォルダ構成
