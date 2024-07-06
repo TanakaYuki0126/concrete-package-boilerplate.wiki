@@ -38,4 +38,7 @@
 - /dashboard/shindan を表示するとエラーが出る
 
 ## MySQLへリモートアクセスする
-- `mysql -u{ユーザー名} -p concrete 54.168.156.155`
+- サーバー上
+`mysql -uroot -p concrete`
+- Sequel Ace(リモート)
+![image](https://github.com/TanakaYuki0126/concrete-package-boilerplate/assets/86523364/b6577bb1-f813-4eb4-99ed-8fc3ffc997c4)
