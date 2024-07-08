@@ -46,3 +46,6 @@
 `create user 'ユーザー名'@'%' identified by 'パスワード';`
 - 権限の付与
 `grant all privileges on concrete.* to 'katsumaryujin'@'%';`
+- シンボリックリンクの付与`ln -s [リンク先]　[リンク名称]`
+- 既存のシンボリックリンクの向き変更`ln -nfs [リンク先] [リンク名称]`
+ 
