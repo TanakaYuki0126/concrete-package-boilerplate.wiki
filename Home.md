@@ -48,4 +48,5 @@
 `grant all privileges on concrete.* to 'katsumaryujin'@'%';`
 - シンボリックリンクの付与`ln -s [リンク先]　[リンク名称]`
 - 既存のシンボリックリンクの向き変更`ln -nfs [リンク先] [リンク名称]`
+- ssh-keygen -R ec2-54-168-156-155.ap-northeast-1.compute.amazonaws.com
  
